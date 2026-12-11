@@ -1,5 +1,5 @@
 import com.github.benmanes.caffeine.cache.*;
-class Cache {
+class CacheExemplo {
   Cache<String, Object> criar() {
     // alvo: sentinel-mem-cache-sem-limite
     return Caffeine.newBuilder().build();
